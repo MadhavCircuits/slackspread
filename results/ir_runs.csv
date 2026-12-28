@@ -1,0 +1,17 @@
+report,date,min_V,avg_V,total_current_mA
+pnr/baseline_stress/rail_results/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sun Oct 25 12:19:19 2026,0.845,0.865,97.13
+pnr/rail_results/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sat Oct 31 22:03:13 2026,0.842,0.864,97.32
+pnr/rail_results/core_25C_avg_2/Reports/VDD/VDD.main.rpt,Sat Oct 31 22:30:37 2026,0.843,0.864,96.69
+pnr/rail_results_before/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sun Oct 25 12:19:19 2026,0.845,0.865,97.13
+pnr/rail_results_control/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sat Oct 31 18:18:41 2026,0.841,0.864,96.47
+pnr/rail_results_ctrl2/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Fri Dec 25 15:42:59 2026,0.850,0.868,88.54
+pnr/rail_results_ctrl2/core_25C_avg_2/Reports/VDD/VDD.main.rpt,Fri Dec 25 16:20:39 2026,0.842,0.864,96.41
+pnr/rail_results_final/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Thu Dec 17 21:23:08 2026,0.842,0.864,96.55
+pnr/rail_results_final/core_25C_avg_2/Reports/VDD/VDD.main.rpt,Fri Dec 25 15:39:20 2026,0.850,0.868,88.54
+pnr/rail_results_pad300/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sat Oct 31 17:55:31 2026,0.842,0.864,96.61
+pnr/rail_results_pad4_2/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sat Oct 31 21:35:58 2026,0.842,0.864,97.32
+pnr/rail_results_pad808/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sat Oct 31 18:09:25 2026,0.843,0.864,96.64
+pnr/rail_results_scale1/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Sun Oct 25 12:14:00 2026,0.899,0.899,2.43
+pnr/rail_results_stripe/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Fri Dec 25 16:30:18 2026,0.852,0.867,96.41
+pnr/rail_results_strong/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Fri Oct 23 21:01:43 2026,0.899,0.899,3.17
+pnr/rail_results_v2/core_25C_avg_1/Reports/VDD/VDD.main.rpt,Fri Dec 25 15:37:40 2026,0.841,0.864,96.59

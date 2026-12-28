@@ -1,0 +1,4 @@
+run,hotspot_cells_matched,hotspot_avg_drop_mV,hotspot_worst_drop_mV,chip_worst_drop_mV
+control,343,40.69,55.41,58.49
+padding,336,39.98,55.32,59.01
+stripe,343,36.86,46.94,47.80
